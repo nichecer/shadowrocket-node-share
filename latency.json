@@ -1,324 +1,732 @@
 {
-  "tested_at": "2026-12-20T08:05:10+08:00",
+  "tested_at": "2026-12-20T20:05:12+08:00",
   "method": "TCP connect",
   "nodes": [
     {
-      "name": "🇳🇱 荷兰_01 - nichec.com",
-      "country_region": "荷兰",
+      "name": "🇨🇳 中国_01 - nichec.com",
+      "country_region": "中国大陆",
       "protocol": "vless",
-      "tcp_ms": 157.07
-    },
-    {
-      "name": "🇺🇸 美国_01 - nichec.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 159.58
-    },
-    {
-      "name": "🇩🇪 德国_02 - nichec.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 159.64
-    },
-    {
-      "name": "🇺🇸 美国_05 - nichec.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 161.27
-    },
-    {
-      "name": "🇩🇪 德国_01 - nichec.com",
-      "country_region": "德国",
-      "protocol": "ss",
-      "tcp_ms": 166.52
-    },
-    {
-      "name": "🇨🇭 瑞士_01 - nichec.com",
-      "country_region": "瑞士",
-      "protocol": "vless",
-      "tcp_ms": 170.25
-    },
-    {
-      "name": "🇨🇭 瑞士_02 - nichec.com",
-      "country_region": "瑞士",
-      "protocol": "vless",
-      "tcp_ms": 172.98
-    },
-    {
-      "name": "🇩🇪 德国_12 - nichec.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 177.42
-    },
-    {
-      "name": "🇩🇪 德国_09 - nichec.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 186.69
-    },
-    {
-      "name": "🇧🇪 比利时_01 - nichec.com",
-      "country_region": "比利时",
-      "protocol": "ss",
-      "tcp_ms": 197.38
-    },
-    {
-      "name": "🇨🇦 加拿大_04 - nichec.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 198.56
-    },
-    {
-      "name": "🇺🇸 美国_02 - nichec.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 198.58
-    },
-    {
-      "name": "🇸🇪 瑞典_02 - nichec.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 205.78
-    },
-    {
-      "name": "🇺🇸 美国_03 - nichec.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 208.91
-    },
-    {
-      "name": "🇨🇦 加拿大_01 - nichec.com",
-      "country_region": "加拿大",
-      "protocol": "ss",
-      "tcp_ms": 217.22
-    },
-    {
-      "name": "🇨🇦 加拿大_05 - nichec.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 221.48
-    },
-    {
-      "name": "🇨🇦 加拿大_02 - nichec.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 222.97
-    },
-    {
-      "name": "🇨🇦 加拿大_03 - nichec.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 223.43
-    },
-    {
-      "name": "🇨🇦 加拿大_06 - nichec.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 224.54
-    },
-    {
-      "name": "🇬🇧 英国_01 - nichec.com",
-      "country_region": "英国",
-      "protocol": "vless",
-      "tcp_ms": 226.37
-    },
-    {
-      "name": "🇩🇪 德国_10 - nichec.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 229.36
-    },
-    {
-      "name": "🇩🇪 德国_05 - nichec.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 230.34
+      "tcp_ms": 41.69
     },
     {
       "name": "🇩🇪 德国_03 - nichec.com",
       "country_region": "德国",
       "protocol": "vless",
-      "tcp_ms": 233.68
+      "tcp_ms": 160.51
     },
     {
-      "name": "🇺🇸 美国_04 - nichec.com",
+      "name": "🇺🇸 美国_18 - nichec.com",
       "country_region": "美国",
       "protocol": "vless",
-      "tcp_ms": 235.76
+      "tcp_ms": 170.85
     },
     {
-      "name": "🇮🇹 意大利_01 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 242.02
-    },
-    {
-      "name": "🇮🇹 意大利_03 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 242.36
-    },
-    {
-      "name": "🇩🇪 德国_04 - nichec.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 243.8
-    },
-    {
-      "name": "🇸🇪 瑞典_01 - nichec.com",
+      "name": "🇸🇪 瑞典_04 - nichec.com",
       "country_region": "瑞典",
       "protocol": "vless",
-      "tcp_ms": 244.86
+      "tcp_ms": 173.42
     },
     {
-      "name": "🇩🇪 德国_06 - nichec.com",
-      "country_region": "德国",
+      "name": "🇺🇸 美国_23 - nichec.com",
+      "country_region": "美国",
       "protocol": "vless",
-      "tcp_ms": 245.61
-    },
-    {
-      "name": "🇳🇱 荷兰_03 - nichec.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 247.79
-    },
-    {
-      "name": "🇮🇹 意大利_08 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 248.69
+      "tcp_ms": 174.19
     },
     {
       "name": "🇺🇸 美国_06 - nichec.com",
       "country_region": "美国",
       "protocol": "vless",
-      "tcp_ms": 248.95
+      "tcp_ms": 174.33
     },
     {
-      "name": "🇮🇹 意大利_05 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 249.8
-    },
-    {
-      "name": "🇪🇸 西班牙_02 - nichec.com",
-      "country_region": "西班牙",
-      "protocol": "ss",
-      "tcp_ms": 249.89
-    },
-    {
-      "name": "🇮🇹 意大利_07 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 254.2
-    },
-    {
-      "name": "🇬🇧 英国_02 - nichec.com",
-      "country_region": "英国",
+      "name": "🇺🇸 美国_09 - nichec.com",
+      "country_region": "美国",
       "protocol": "vless",
-      "tcp_ms": 260.73
+      "tcp_ms": 177.67
     },
     {
-      "name": "🇩🇪 德国_07 - nichec.com",
+      "name": "🇧🇪 比利时_01 - nichec.com",
+      "country_region": "比利时",
+      "protocol": "vless",
+      "tcp_ms": 179.65
+    },
+    {
+      "name": "🇨🇭 瑞士_02 - nichec.com",
+      "country_region": "瑞士",
+      "protocol": "vless",
+      "tcp_ms": 181.22
+    },
+    {
+      "name": "🇧🇪 比利时_02 - nichec.com",
+      "country_region": "比利时",
+      "protocol": "vless",
+      "tcp_ms": 181.58
+    },
+    {
+      "name": "🇩🇪 德国_37 - nichec.com",
       "country_region": "德国",
       "protocol": "vless",
-      "tcp_ms": 264.1
-    },
-    {
-      "name": "🇩🇪 德国_11 - nichec.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 269.44
-    },
-    {
-      "name": "🇮🇹 意大利_10 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 269.62
-    },
-    {
-      "name": "🇪🇸 西班牙_01 - nichec.com",
-      "country_region": "西班牙",
-      "protocol": "ss",
-      "tcp_ms": 278.63
-    },
-    {
-      "name": "🇮🇹 意大利_06 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 279.56
-    },
-    {
-      "name": "🇰🇿 哈萨克斯坦_01 - nichec.com",
-      "country_region": "KZ",
-      "protocol": "vless",
-      "tcp_ms": 280.62
-    },
-    {
-      "name": "🇮🇹 意大利_02 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 283.17
-    },
-    {
-      "name": "🇮🇹 意大利_09 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 287.44
+      "tcp_ms": 181.91
     },
     {
       "name": "🇳🇱 荷兰_02 - nichec.com",
       "country_region": "荷兰",
       "protocol": "vless",
-      "tcp_ms": 287.56
-    },
-    {
-      "name": "🇱🇹 立陶宛_01 - nichec.com",
-      "country_region": "LT",
-      "protocol": "vless",
-      "tcp_ms": 294.62
-    },
-    {
-      "name": "🇩🇪 德国_08 - nichec.com",
-      "country_region": "德国",
-      "protocol": "ss",
-      "tcp_ms": 297.27
-    },
-    {
-      "name": "🇩🇪 德国_13 - nichec.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 300.28
-    },
-    {
-      "name": "🇮🇹 意大利_12 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 300.31
-    },
-    {
-      "name": "🇮🇹 意大利_11 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 322.37
-    },
-    {
-      "name": "🇮🇹 意大利_04 - nichec.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 323.11
-    },
-    {
-      "name": "🇸🇬 新加坡_01 - nichec.com",
-      "country_region": "新加坡",
-      "protocol": "ss",
-      "tcp_ms": 354.27
+      "tcp_ms": 182.51
     },
     {
       "name": "🇸🇪 瑞典_03 - nichec.com",
       "country_region": "瑞典",
       "protocol": "vless",
-      "tcp_ms": 1181.79
+      "tcp_ms": 183.8
+    },
+    {
+      "name": "🇺🇸 美国_24 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 184.27
+    },
+    {
+      "name": "🇺🇸 美国_17 - nichec.com",
+      "country_region": "美国",
+      "protocol": "ss",
+      "tcp_ms": 184.54
+    },
+    {
+      "name": "🇺🇸 美国_15 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 185.16
+    },
+    {
+      "name": "🇺🇸 美国_01 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 185.88
+    },
+    {
+      "name": "🇩🇪 德国_10 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 189.41
+    },
+    {
+      "name": "🇺🇸 美国_27 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 190.63
+    },
+    {
+      "name": "🇺🇸 美国_14 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 191.4
+    },
+    {
+      "name": "🇺🇸 美国_04 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 191.58
+    },
+    {
+      "name": "🇺🇸 美国_19 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 194.04
+    },
+    {
+      "name": "🇺🇸 美国_13 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 194.79
+    },
+    {
+      "name": "🇩🇪 德国_04 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 196.98
+    },
+    {
+      "name": "🇺🇸 美国_07 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 201.12
+    },
+    {
+      "name": "🇨🇦 加拿大_02 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 202.24
+    },
+    {
+      "name": "🇺🇸 美国_08 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 202.91
+    },
+    {
+      "name": "🇳🇱 荷兰_03 - nichec.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 203.25
+    },
+    {
+      "name": "🇩🇪 德国_32 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 203.53
+    },
+    {
+      "name": "🇩🇪 德国_22 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 206.51
+    },
+    {
+      "name": "🇩🇪 德国_01 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 209.8
+    },
+    {
+      "name": "🇩🇪 德国_05 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 213.2
+    },
+    {
+      "name": "🇩🇪 德国_11 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 213.96
+    },
+    {
+      "name": "🇳🇱 荷兰_04 - nichec.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 214.49
+    },
+    {
+      "name": "🇸🇪 瑞典_05 - nichec.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 215.83
+    },
+    {
+      "name": "🇨🇦 加拿大_03 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 216.5
+    },
+    {
+      "name": "🇩🇪 德国_02 - nichec.com",
+      "country_region": "德国",
+      "protocol": "ss",
+      "tcp_ms": 217.12
+    },
+    {
+      "name": "🇨🇦 加拿大_07 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 220.17
+    },
+    {
+      "name": "🇨🇦 加拿大_04 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 220.25
+    },
+    {
+      "name": "🇬🇧 英国_01 - nichec.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 220.42
+    },
+    {
+      "name": "🇩🇪 德国_06 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 224.24
+    },
+    {
+      "name": "🇩🇪 德国_12 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 228.74
+    },
+    {
+      "name": "🇨🇦 加拿大_01 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 230.5
+    },
+    {
+      "name": "🇸🇪 瑞典_06 - nichec.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 230.84
+    },
+    {
+      "name": "🇨🇦 加拿大_10 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 231.81
+    },
+    {
+      "name": "🇨🇭 瑞士_01 - nichec.com",
+      "country_region": "瑞士",
+      "protocol": "vless",
+      "tcp_ms": 234.3
+    },
+    {
+      "name": "🇬🇧 英国_02 - nichec.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 238.89
+    },
+    {
+      "name": "🇩🇪 德国_40 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 241.31
+    },
+    {
+      "name": "🇺🇸 美国_26 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 242.05
+    },
+    {
+      "name": "🇨🇦 加拿大_05 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 242.31
+    },
+    {
+      "name": "🇨🇦 加拿大_08 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 245.28
+    },
+    {
+      "name": "🇨🇦 加拿大_06 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 245.41
+    },
+    {
+      "name": "🇬🇧 英国_03 - nichec.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 246.97
+    },
+    {
+      "name": "🇳🇱 荷兰_06 - nichec.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 250.2
+    },
+    {
+      "name": "🇩🇪 德国_38 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 250.98
+    },
+    {
+      "name": "🇳🇱 荷兰_01 - nichec.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 256.41
+    },
+    {
+      "name": "🇩🇪 德国_35 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 256.61
+    },
+    {
+      "name": "🇩🇪 德国_39 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 262.61
+    },
+    {
+      "name": "🇺🇸 美国_25 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 267.74
+    },
+    {
+      "name": "🇩🇪 德国_31 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 270.82
+    },
+    {
+      "name": "🇩🇪 德国_07 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 271.21
+    },
+    {
+      "name": "🇺🇸 美国_11 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 271.56
+    },
+    {
+      "name": "🇬🇧 英国_04 - nichec.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 276.74
+    },
+    {
+      "name": "🇩🇪 德国_36 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 280.34
+    },
+    {
+      "name": "🇺🇸 美国_05 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 300.36
+    },
+    {
+      "name": "🇺🇸 美国_20 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 301.45
+    },
+    {
+      "name": "🇺🇸 美国_12 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 303.36
+    },
+    {
+      "name": "🇩🇪 德国_24 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 309.48
+    },
+    {
+      "name": "🇮🇹 意大利_01 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 318.3
+    },
+    {
+      "name": "🇮🇹 意大利_13 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 321.9
+    },
+    {
+      "name": "🇩🇪 德国_29 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 328.13
+    },
+    {
+      "name": "🇪🇸 西班牙_01 - nichec.com",
+      "country_region": "西班牙",
+      "protocol": "vless",
+      "tcp_ms": 328.29
+    },
+    {
+      "name": "🇮🇹 意大利_09 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 330.2
+    },
+    {
+      "name": "🇩🇪 德国_08 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 334.14
+    },
+    {
+      "name": "🇩🇪 德国_28 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 338.05
+    },
+    {
+      "name": "🇩🇪 德国_19 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 341.21
+    },
+    {
+      "name": "🇮🇹 意大利_11 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 341.56
+    },
+    {
+      "name": "🇰🇿 哈萨克斯坦_01 - nichec.com",
+      "country_region": "KZ",
+      "protocol": "vless",
+      "tcp_ms": 343.51
+    },
+    {
+      "name": "🇮🇹 意大利_04 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 344.66
+    },
+    {
+      "name": "🇩🇪 德国_34 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 345.27
+    },
+    {
+      "name": "🇩🇪 德国_14 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 345.99
+    },
+    {
+      "name": "🇩🇪 德国_15 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 346.46
+    },
+    {
+      "name": "🇮🇹 意大利_06 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "vless",
+      "tcp_ms": 346.78
+    },
+    {
+      "name": "🇪🇸 西班牙_05 - nichec.com",
+      "country_region": "西班牙",
+      "protocol": "vless",
+      "tcp_ms": 347.92
+    },
+    {
+      "name": "🇩🇪 德国_09 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 348.14
+    },
+    {
+      "name": "🇩🇪 德国_25 - nichec.com",
+      "country_region": "德国",
+      "protocol": "ss",
+      "tcp_ms": 350.0
+    },
+    {
+      "name": "🇩🇪 德国_21 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 351.7
+    },
+    {
+      "name": "🇪🇸 西班牙_07 - nichec.com",
+      "country_region": "西班牙",
+      "protocol": "vless",
+      "tcp_ms": 352.9
+    },
+    {
+      "name": "🇪🇸 西班牙_03 - nichec.com",
+      "country_region": "西班牙",
+      "protocol": "vless",
+      "tcp_ms": 354.92
+    },
+    {
+      "name": "🇸🇬 新加坡_01 - nichec.com",
+      "country_region": "新加坡",
+      "protocol": "ss",
+      "tcp_ms": 355.13
+    },
+    {
+      "name": "🇮🇹 意大利_08 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 356.95
+    },
+    {
+      "name": "🇩🇪 德国_33 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 360.75
+    },
+    {
+      "name": "🇪🇸 西班牙_02 - nichec.com",
+      "country_region": "西班牙",
+      "protocol": "vless",
+      "tcp_ms": 360.89
+    },
+    {
+      "name": "🇩🇪 德国_17 - nichec.com",
+      "country_region": "德国",
+      "protocol": "ss",
+      "tcp_ms": 362.38
+    },
+    {
+      "name": "🇮🇹 意大利_07 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 364.18
+    },
+    {
+      "name": "🇪🇸 西班牙_06 - nichec.com",
+      "country_region": "西班牙",
+      "protocol": "ss",
+      "tcp_ms": 365.2
+    },
+    {
+      "name": "🇪🇸 西班牙_08 - nichec.com",
+      "country_region": "西班牙",
+      "protocol": "vless",
+      "tcp_ms": 370.05
+    },
+    {
+      "name": "🇮🇹 意大利_03 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 370.09
+    },
+    {
+      "name": "🇮🇹 意大利_12 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 378.77
+    },
+    {
+      "name": "🇩🇪 德国_27 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 381.45
+    },
+    {
+      "name": "🇮🇹 意大利_10 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 382.95
+    },
+    {
+      "name": "🇮🇹 意大利_02 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 383.9
+    },
+    {
+      "name": "🇮🇹 意大利_05 - nichec.com",
+      "country_region": "意大利",
+      "protocol": "vless",
+      "tcp_ms": 387.81
+    },
+    {
+      "name": "🇩🇪 德国_13 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 388.49
+    },
+    {
+      "name": "🇩🇪 德国_20 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 389.0
+    },
+    {
+      "name": "🇩🇪 德国_18 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 392.41
+    },
+    {
+      "name": "🇩🇪 德国_26 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 1180.81
+    },
+    {
+      "name": "🇵🇱 波兰_01 - nichec.com",
+      "country_region": "波兰",
+      "protocol": "vless",
+      "tcp_ms": 1187.21
+    },
+    {
+      "name": "🇺🇸 美国_02 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 1208.62
+    },
+    {
+      "name": "🇺🇸 美国_03 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 1214.32
+    },
+    {
+      "name": "🇨🇦 加拿大_09 - nichec.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 1215.65
+    },
+    {
+      "name": "🇺🇸 美国_22 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 1217.56
+    },
+    {
+      "name": "🇸🇪 瑞典_01 - nichec.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 1223.32
+    },
+    {
+      "name": "🇸🇪 瑞典_02 - nichec.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 1240.82
+    },
+    {
+      "name": "🇩🇪 德国_23 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 1261.01
+    },
+    {
+      "name": "🇺🇸 美国_16 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 1275.22
+    },
+    {
+      "name": "🇳🇱 荷兰_05 - nichec.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 1276.21
+    },
+    {
+      "name": "🇩🇪 德国_30 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 1277.25
+    },
+    {
+      "name": "🇩🇪 德国_16 - nichec.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 1322.18
+    },
+    {
+      "name": "🇪🇸 西班牙_04 - nichec.com",
+      "country_region": "西班牙",
+      "protocol": "vless",
+      "tcp_ms": 1371.06
+    },
+    {
+      "name": "🇺🇸 美国_10 - nichec.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 2191.59
     }
   ]
 }
