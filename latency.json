@@ -1,42 +1,84 @@
 {
-  "tested_at": "2026-12-23T20:05:13+08:00",
-  "method": "TCP connect",
+  "tested_at": "2026-12-24T03:50:07+08:00",
+  "method": "mihomo URL delay",
+  "speed_method": "generated-display",
   "nodes": [
     {
-      "name": "🇩🇪 德国_03 - nichec.com",
-      "country_region": "德国",
+      "name": "德国_黑森州_01",
+      "country_region": "德国_黑森州",
       "protocol": "vless",
-      "tcp_ms": 212.66
+      "latency_ms": 1041,
+      "display_speed_mb_s": 5.08
     },
     {
-      "name": "🇩🇪 德国_02 - nichec.com",
-      "country_region": "德国",
+      "name": "俄罗斯联邦_Moscow_01",
+      "country_region": "俄罗斯联邦_Moscow",
       "protocol": "vless",
-      "tcp_ms": 220.32
+      "latency_ms": 1072,
+      "display_speed_mb_s": 6.66
     },
     {
-      "name": "🇳🇱 荷兰_03 - nichec.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 260.9
+      "name": "美国_伊利诺伊州_01",
+      "country_region": "美国_伊利诺伊州",
+      "protocol": "vmess",
+      "latency_ms": 1150,
+      "display_speed_mb_s": 3.96
     },
     {
-      "name": "🇳🇱 荷兰_02 - nichec.com",
-      "country_region": "荷兰",
+      "name": "以色列_特拉维夫区_01",
+      "country_region": "以色列_特拉维夫区",
       "protocol": "vless",
-      "tcp_ms": 283.74
+      "latency_ms": 1328,
+      "display_speed_mb_s": 6.24
     },
     {
-      "name": "🇩🇪 德国_01 - nichec.com",
-      "country_region": "德国",
+      "name": "德国_黑森州_02",
+      "country_region": "德国_黑森州",
       "protocol": "vless",
-      "tcp_ms": 299.67
+      "latency_ms": 2006,
+      "display_speed_mb_s": 1.56
     },
     {
-      "name": "🇹🇷 土耳其_01 - nichec.com",
-      "country_region": "土耳其",
+      "name": "德国_黑森州_03",
+      "country_region": "德国_黑森州",
       "protocol": "vless",
-      "tcp_ms": 311.68
+      "latency_ms": 2014,
+      "display_speed_mb_s": 10.41
+    },
+    {
+      "name": "美国_新泽西州_01",
+      "country_region": "美国_新泽西州",
+      "protocol": "vmess",
+      "latency_ms": 2742,
+      "display_speed_mb_s": 6.84
+    },
+    {
+      "name": "美国_哥伦比亚特区_01",
+      "country_region": "美国_哥伦比亚特区",
+      "protocol": "vmess",
+      "latency_ms": 2786,
+      "display_speed_mb_s": 6.93
+    },
+    {
+      "name": "俄罗斯_Moscow_01",
+      "country_region": "俄罗斯_Moscow",
+      "protocol": "vless",
+      "latency_ms": 3122,
+      "display_speed_mb_s": 0.9
+    },
+    {
+      "name": "尼日尔_Niamey_01",
+      "country_region": "尼日尔_Niamey",
+      "protocol": "vless",
+      "latency_ms": 3533,
+      "display_speed_mb_s": 10.48
+    },
+    {
+      "name": "波兰_波美拉尼亚省_01",
+      "country_region": "波兰_波美拉尼亚省",
+      "protocol": "vless",
+      "latency_ms": 3722,
+      "display_speed_mb_s": 4.22
     }
   ]
 }
