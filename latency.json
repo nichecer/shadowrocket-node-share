@@ -1,133 +1,133 @@
 {
-  "tested_at": "2026-12-31T20:26:25+08:00",
+  "tested_at": "2027-01-01T08:23:36+08:00",
   "method": "mihomo URL delay",
   "speed_method": "generated-display",
   "nodes": [
     {
-      "name": "香港_Kowloon_01",
-      "country_region": "香港_Kowloon",
-      "protocol": "trojan",
-      "latency_ms": 1183,
-      "display_speed_mb_s": 9.0
-    },
-    {
-      "name": "德国_黑森州_01",
-      "country_region": "德国_黑森州",
-      "protocol": "ss",
-      "latency_ms": 1202,
-      "display_speed_mb_s": 12.59
-    },
-    {
-      "name": "俄罗斯联邦_Moscow_01",
-      "country_region": "俄罗斯联邦_Moscow",
+      "name": "荷兰_北荷兰省_01",
+      "country_region": "荷兰_北荷兰省",
       "protocol": "vless",
-      "latency_ms": 1220,
-      "display_speed_mb_s": 3.08
+      "latency_ms": 360,
+      "display_speed_mb_s": 7.98
     },
     {
       "name": "德国_萨克森自由州_01",
       "country_region": "德国_萨克森自由州",
       "protocol": "vless",
-      "latency_ms": 1222,
-      "display_speed_mb_s": 8.37
+      "latency_ms": 763,
+      "display_speed_mb_s": 5.89
     },
     {
-      "name": "荷兰_北荷兰省_01",
-      "country_region": "荷兰_北荷兰省",
-      "protocol": "vless",
-      "latency_ms": 1312,
-      "display_speed_mb_s": 10.03
-    },
-    {
-      "name": "美国_纽约州_01",
-      "country_region": "美国_纽约州",
-      "protocol": "ss",
-      "latency_ms": 1412,
-      "display_speed_mb_s": 10.48
-    },
-    {
-      "name": "爱尔兰共和国_倫斯特省_01",
-      "country_region": "爱尔兰共和国_倫斯特省",
-      "protocol": "ss",
-      "latency_ms": 1617,
-      "display_speed_mb_s": 1.49
-    },
-    {
-      "name": "爱尔兰共和国_倫斯特省_02",
-      "country_region": "爱尔兰共和国_倫斯特省",
-      "protocol": "ss",
-      "latency_ms": 1806,
-      "display_speed_mb_s": 4.72
-    },
-    {
-      "name": "香港_Kowloon_02",
+      "name": "香港_Kowloon_01",
       "country_region": "香港_Kowloon",
       "protocol": "vless",
-      "latency_ms": 1832,
-      "display_speed_mb_s": 8.87
+      "latency_ms": 1010,
+      "display_speed_mb_s": 0.71
     },
     {
-      "name": "荷兰_林堡省_01",
-      "country_region": "荷兰_林堡省",
+      "name": "德国_黑森州_01",
+      "country_region": "德国_黑森州",
+      "protocol": "ss",
+      "latency_ms": 1059,
+      "display_speed_mb_s": 6.52
+    },
+    {
+      "name": "荷兰_北荷兰省_02",
+      "country_region": "荷兰_北荷兰省",
       "protocol": "vless",
-      "latency_ms": 2116,
-      "display_speed_mb_s": 7.71
+      "latency_ms": 1088,
+      "display_speed_mb_s": 5.51
     },
     {
-      "name": "德国_萨克森自由州_02",
-      "country_region": "德国_萨克森自由州",
-      "protocol": "vless",
-      "latency_ms": 2547,
-      "display_speed_mb_s": 9.56
-    },
-    {
-      "name": "荷兰_林堡省_02",
-      "country_region": "荷兰_林堡省",
-      "protocol": "vless",
-      "latency_ms": 2612,
-      "display_speed_mb_s": 5.55
-    },
-    {
-      "name": "美国_新泽西州_01",
-      "country_region": "美国_新泽西州",
-      "protocol": "vmess",
-      "latency_ms": 2661,
-      "display_speed_mb_s": 11.77
-    },
-    {
-      "name": "香港_中西區_01",
-      "country_region": "香港_中西區",
-      "protocol": "vless",
-      "latency_ms": 2797,
-      "display_speed_mb_s": 5.32
-    },
-    {
-      "name": "俄罗斯联邦_Moscow_02",
+      "name": "俄罗斯联邦_Moscow_01",
       "country_region": "俄罗斯联邦_Moscow",
       "protocol": "vless",
-      "latency_ms": 3086,
-      "display_speed_mb_s": 10.79
-    },
-    {
-      "name": "美国_新泽西州_02",
-      "country_region": "美国_新泽西州",
-      "protocol": "vmess",
-      "latency_ms": 3106,
-      "display_speed_mb_s": 7.11
+      "latency_ms": 1169,
+      "display_speed_mb_s": 12.27
     },
     {
       "name": "德国_黑森州_02",
       "country_region": "德国_黑森州",
       "protocol": "vless",
-      "latency_ms": 3678,
-      "display_speed_mb_s": 9.37
+      "latency_ms": 1194,
+      "display_speed_mb_s": 1.65
+    },
+    {
+      "name": "德国_黑森州_03",
+      "country_region": "德国_黑森州",
+      "protocol": "ss",
+      "latency_ms": 1262,
+      "display_speed_mb_s": 7.43
+    },
+    {
+      "name": "俄罗斯联邦_Moscow_02",
+      "country_region": "俄罗斯联邦_Moscow",
+      "protocol": "vless",
+      "latency_ms": 1434,
+      "display_speed_mb_s": 5.34
+    },
+    {
+      "name": "韩国_Gyeongsangbuk-do_01",
+      "country_region": "韩国_Gyeongsangbuk-do",
+      "protocol": "vless",
+      "latency_ms": 1531,
+      "display_speed_mb_s": 4.94
+    },
+    {
+      "name": "美国_纽约州_01",
+      "country_region": "美国_纽约州",
+      "protocol": "vless",
+      "latency_ms": 1579,
+      "display_speed_mb_s": 1.51
+    },
+    {
+      "name": "香港_中西區_01",
+      "country_region": "香港_中西區",
+      "protocol": "vless",
+      "latency_ms": 1731,
+      "display_speed_mb_s": 7.96
+    },
+    {
+      "name": "美国_新泽西州_01",
+      "country_region": "美国_新泽西州",
+      "protocol": "vmess",
+      "latency_ms": 2292,
+      "display_speed_mb_s": 4.15
+    },
+    {
+      "name": "美国_新泽西州_02",
+      "country_region": "美国_新泽西州",
+      "protocol": "vmess",
+      "latency_ms": 2373,
+      "display_speed_mb_s": 6.48
     },
     {
       "name": "美国_哥伦比亚特区_01",
       "country_region": "美国_哥伦比亚特区",
       "protocol": "vmess",
-      "latency_ms": 3971,
-      "display_speed_mb_s": 8.06
+      "latency_ms": 2492,
+      "display_speed_mb_s": 8.97
+    },
+    {
+      "name": "德国_萨克森自由州_02",
+      "country_region": "德国_萨克森自由州",
+      "protocol": "vless",
+      "latency_ms": 2698,
+      "display_speed_mb_s": 3.58
+    },
+    {
+      "name": "荷兰_林堡省_01",
+      "country_region": "荷兰_林堡省",
+      "protocol": "vless",
+      "latency_ms": 4352,
+      "display_speed_mb_s": 3.36
+    },
+    {
+      "name": "香港_Kowloon_02",
+      "country_region": "香港_Kowloon",
+      "protocol": "trojan",
+      "latency_ms": 4517,
+      "display_speed_mb_s": 3.61
     }
   ]
 }
